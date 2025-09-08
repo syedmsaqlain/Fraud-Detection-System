@@ -1,0 +1,128 @@
+/* Global styles */
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #f5f7fa, #e4ebf1);
+  color: #333;
+}
+
+/* App container */
+.app-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Header */
+.app-container h1 {
+  text-align: center;
+  font-size: 2rem;
+  color: #1a237e; /* deep indigo */
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+/* Logo placeholder */
+.logo {
+  width: 40px;
+  height: 40px;
+  background: #1a237e;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+/* Panels */
+.panel {
+  background: #ffffffcc; /* translucent white */
+  border-radius: 12px;
+  padding: 20px;
+  margin: 20px 0;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  backdrop-filter: blur(6px);
+}
+
+/* Panel headings */
+.panel h2 {
+  margin-top: 0;
+  color: #0d47a1;
+  border-bottom: 2px solid #e3f2fd;
+  padding-bottom: 6px;
+  margin-bottom: 15px;
+}
+
+/* Section headers inside forms */
+.txn-form h3 {
+  margin-top: 15px;
+  margin-bottom: 8px;
+  color: #1565c0;
+  font-size: 1rem;
+}
+
+/* Form grid */
+.txn-form.grid-form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 15px;
+}
+
+/* Labels */
+.txn-form label {
+  display: flex;
+  flex-direction: column;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #37474f;
+}
+
+/* Inputs */
+.txn-form input[type="text"],
+.txn-form input[type="number"],
+.txn-form input[type="checkbox"] {
+  margin-top: 4px;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #cfd8dc;
+  font-size: 0.9rem;
+}
+
+/* Checkbox */
+.checkbox-label {
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Submit button */
+.submit-btn {
+  background: #1a237e;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.submit-btn:hover {
+  background: #283593;
+}
+
+/* Results */
+.results p {
+  font-size: 1.1rem;
+  margin: 8px 0;
+}
+
+.error {
+  color: #c62828;
+  font-weight: bold;
+}
